@@ -5,7 +5,7 @@ pipeline {
         // อ้างอิง ID ของตู้เซฟรหัสผ่านที่เราสร้างไว้
         DOCKERHUB_CREDENTIALS = credentials('dockerhub-creds')
         // ⚠️ สำคัญ: เปลี่ยน your_username เป็นชื่อผู้ใช้ Docker Hub ของคุณ
-        DOCKER_IMAGE = 'your_username/task-api' 
+        DOCKER_IMAGE = 'siridet4826/task-api' 
         DOCKER_TAG = "v${env.BUILD_ID}"
     }
 
